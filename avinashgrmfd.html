@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avinash G R — AMFI Registered Mutual Fund Distributor (ARN-152386)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="brand">Avinash G R</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#calculator">SIP Calculator</a>
+        <a href="#contact" class="btn primary small">Inquire Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container">
+      <span class="badge">AMFI Registered Mutual Fund Distributor | ARN-152386</span>
+      <h1>Goal-Based Mutual Fund Distribution for Long-Term Wealth Creation</h1>
+      <p class="summary">
+        Hi, I'm <strong>Avinash G R</strong>. As an AMFI-registered Mutual Fund Distributor based in Davangere, I help individuals and families build disciplined mutual fund portfolios aligned with their life goals, time horizon, and risk profile.
+      </p>
+      <div class="actions">
+        <a href="#contact" class="btn primary">Request a Portfolio Discussion</a>
+        <a href="#services" class="btn">Explore Services</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- About & Credentials -->
+    <section id="about" class="section">
+      <h2>About & Credentials</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>My Approach to Wealth Creation</h3>
+          <p>
+            Successful investing relies on asset allocation, consistent SIP discipline, and staying invested through market cycles. I help you select suitable mutual fund schemes and stay on track without emotional decision-making.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Registrations & Qualifications</h3>
+          <ul class="clean-list">
+            <li><strong>AMFI Registration:</strong> ARN-152386</li>
+            <li><strong>NISM Certification:</strong> NISM-Series-V-A: Mutual Fund Distributors</li>
+            <li><strong>Base Location:</strong> Davangere, Karnataka</li>
+            <li><strong>Service Mode:</strong> In-Person (Davangere) & Online Pan-India</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+      <h2>Mutual Fund Services</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Goal-Based SIP Setup</h3>
+          <p>Structured Systematic Investment Plans (SIPs) mapped to your milestones—retirement, children's education, or home purchase.</p>
+        </div>
+        <div class="card">
+          <h3>Existing Portfolio Review</h3>
+          <p>Evaluation of your current mutual fund holdings to identify scheme overlap, trailing underperformers, and asset allocation gaps.</p>
+        </div>
+        <div class="card">
+          <h3>Tax-Saving (ELSS) Funds</h3>
+          <p>Section 80C tax-saving mutual fund execution under the Old Tax Regime with a 3-year lock-in period.</p>
+        </div>
+        <div class="card">
+          <h3>Lumpsum & STP Execution</h3>
+          <p>Systematic Transfer Plans (STP) to stagger lump-sum capital gradually into equity schemes to manage market volatility.</p>
+        </div>
+        <div class="card">
+          <h3>Retirement & SWP Cashflow</h3>
+          <p>Setting up Systematic Withdrawal Plans (SWP) to generate regular, tax-efficient monthly cash flows during retirement.</p>
+        </div>
+        <div class="card">
+          <h3>KYC & Onboarding Support</h3>
+          <p>Seamless paperless KYC verification, mandate registration, nomination updates, and consolidated portfolio tracking.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Built-in Interactive SIP Calculator -->
+    <section id="calculator" class="section">
+      <h2>SIP Wealth Estimator</h2>
+      <div class="card calc-card">
+        <div class="calc-inputs">
+          <div class="input-group">
+            <label for="sipAmount">Monthly SIP Amount (₹): <strong id="sipVal">10,000</strong></label>
+            <input type="range" id="sipAmount" min="1000" max="100000" step="1000" value="10000" oninput="calculateSIP()" />
+          </div>
+          <div class="input-group">
+            <label for="sipYears">Investment Period (Years): <strong id="yearsVal">15</strong></label>
+            <input type="range" id="sipYears" min="1" max="30" step="1" value="15" oninput="calculateSIP()" />
+          </div>
+          <div class="input-group">
+            <label for="sipRate">Expected Annual Return (%): <strong id="rateVal">12</strong>%</label>
+            <input type="range" id="sipRate" min="6" max="18" step="0.5" value="12" oninput="calculateSIP()" />
+          </div>
+        </div>
+        <div class="calc-results">
+          <div class="res-box">
+            <span>Invested Amount</span>
+            <strong id="investedOut">₹18,00,000</strong>
+          </div>
+          <div class="res-box">
+            <span>Estimated Returns</span>
+            <strong id="returnsOut">₹32,45,760</strong>
+          </div>
+          <div class="res-box highlight">
+            <span>Total Projected Value</span>
+            <strong id="totalOut">₹50,45,760</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Client Inquiry Form Section -->
+    <section id="contact" class="section">
+      <h2>Client Inquiry & Consultation</h2>
+      <div class="grid-2 contact-grid">
+        <!-- Inquiry Form -->
+        <div class="card">
+          <h3>Send an Inquiry</h3>
+          <p class="form-sub">Fill in your details below and I will get back to you within 24 hours.</p>
+          <!-- Replace 'YOUR_FORMSPREE_ID' with your actual Formspree endpoint ID -->
+          <form action="https://formspree.io" method="POST" class="inquiry-form">
+            <div class="form-field">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+            </div>
+            <div class="form-field">
+              <label for="phone">Mobile / WhatsApp Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 98449 81524" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" />
+            </div>
+            <div class="form-field">
+              <label for="service">Primary Goal / Service</label>
+              <select id="service" name="service">
+                <option value="New SIP Planning">Start a New SIP</option>
+                <option value="Portfolio Review">Review Existing Mutual Funds</option>
+                <option value="Lumpsum / STP">Lumpsum / STP Investment</option>
+                <option value="Tax Saving (ELSS)">Tax Saving (ELSS)</option>
+                <option value="Retirement / SWP">Retirement / Monthly Income (SWP)</option>
+                <option value="Other">Other Query</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="message">Message / Investment Horizon</label>
+              <textarea id="message" name="message" rows="3" placeholder="Tell me briefly about your investment goal or preferred time to call..."></textarea>
+            </div>
+            <button type="submit" class="btn primary full-width">Submit Inquiry</button>
+          </form>
+        </div>
+
+        <!-- Direct Contact Card -->
+        <div class="card direct-contact">
+          <h3>Direct Contact Details</h3>
+          <p>Prefer a quick chat or call? Reach out directly using any of the options below:</p>
+          <ul class="clean-list contact-info-list">
+            <li><strong>ARN Holder:</strong> Avinash G R (ARN-152386)</li>
+            <li><strong>Phone / WhatsApp:</strong> +91 98449 81524</li>
+            <li><strong>Email:</strong> avinashgr.16@gmail.com</li>
+            <li><strong>Location:</strong> Davangere, Karnataka</li>
+            <li><strong>Consultation Hours:</strong> Mon – Sat, 9:30 AM – 6:30 PM IST</li>
+          </ul>
+          <div class="contact-links">
+            <a href="https://wa.me." target="_blank" rel="noopener" class="btn primary">Chat on WhatsApp</a>
+            <a href="tel:+919844981524" class="btn">Call Directly</a>
+            <a href="mailto:avinashgr.16@gmail.com" class="btn">Send Email</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer & AMFI Regulatory Disclosures -->
+  <footer class="footer">
+    <div class="container">
+      <p class="disclaimer">
+        <strong>Regulatory Disclosure:</strong> Avinash G R is an AMFI-Registered Mutual Fund Distributor (<strong>ARN-152386</strong>) and not a SEBI-Registered Investment Adviser (RIA). In accordance with SEBI/AMFI guidelines, I provide execution-only and incidental distribution services for Regular Plans of Mutual Funds and earn trail commissions from Asset Management Companies (AMCs). Investors also have the option to invest in Direct Plans without distributor involvement.
+      </p>
+      <p class="disclaimer">
+        <strong>Risk Factors:</strong> Mutual Fund investments are subject to market risks, read all scheme related documents carefully. Past performance is not an indicator of future returns.
+      </p>
+      <p class="copyright">© 2026 Avinash G R | AMFI Registered Mutual Fund Distributor (ARN-152386). All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- SIP Calculator Logic -->
+  <script>
+    function formatINR(num) {
